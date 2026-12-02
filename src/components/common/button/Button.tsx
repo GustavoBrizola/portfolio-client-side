@@ -6,7 +6,7 @@ interface ButtonInterface extends ButtonHTMLAttributes<HTMLButtonElement> {
     className?: string;
     variant?: string;
     size?: string;
-    isDisabled: boolean;
+    isDisabled?: boolean;
 }
 
 const Button = ({

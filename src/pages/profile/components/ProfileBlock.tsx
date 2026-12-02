@@ -1,5 +1,5 @@
 import Button from '@/components/common/button'
-import data from './ProfileBlock.json'
+import data from '@/shared/data/ProfileBlock.json'
 import avatar from '/images/photos/avatar_placeholder.png'
 import HorizontalLine from '@/components/common/horizontal-line'
 import GithubContributionGraph from '@/features/github-contribution-graph'
@@ -7,12 +7,13 @@ import GithubContributionGraph from '@/features/github-contribution-graph'
 import githubico from '@/assets/icons/services/github_white.svg'
 import whatsappico from '@/assets/icons/services/whatsapp_white.svg'
 import mailico from '@/assets/icons/services/gmail_white.svg'
+import { Header3 } from '@/components/common/text-styles'
 
 // Refactor as soon as possible, as server-side is build 
 const ProfileBlock = () => {
     return (
         <article>
-            <h3>Profile Card</h3>
+            <Header3>Profile Card</Header3>
             <HorizontalLine/>
             <header>
                 {/* API Call for image */}
@@ -38,7 +39,7 @@ const ProfileBlock = () => {
                     ))}
                 </div>
             </header>
-            <GithubContributionGraph/>
+            <GithubContributionGraph githubUser={`${import.meta.env.VITE_GITHUB_USERNAME}`}/>
             
         </article>
     )

@@ -17,6 +17,11 @@ export const PdfPage: React.FC<PdfPageProps> = ({ pageNumber, textSelect }) => {
             renderTextLayer={textSelect}
             renderAnnotationLayer={false}
             width={width}
+            canvasBackground={'black'}
+            error='Failed'
+            // rotate={90}
+            // suspense={true}
+            // loading='Wait...'
         />
     );
 };

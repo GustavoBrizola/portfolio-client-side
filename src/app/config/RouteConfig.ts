@@ -6,7 +6,7 @@ const routeConfig = {
     projects:   { id: 'projects',   path: '/projects' },
     resume:     { id: 'resume',     path: '/resume' },
     contact:    { id: 'contact',    path: '/contact' },
-    profile:    { id: 'profile',      path: '/profile' },
+    profile:    { id: 'profile',    path: '/profile' },
 } as const;
 
 export default routeConfig;
